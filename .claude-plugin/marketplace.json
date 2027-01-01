@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "minisketch",
+  "description": "Paint plans and recoloured previews for unpainted miniatures",
+  "owner": { "name": "simonepontz", "url": "https://github.com/simonepontz" },
+  "plugins": [
+    {
+      "name": "minisketch",
+      "source": "./plugins/minisketch",
+      "description": "Turns a photo of an unpainted miniature into a paint table and, on request, a recoloured picture"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "minisketch",
+  "version": "0.1.0",
+  "description": "Turns a photo of an unpainted miniature into a paint table and, on request, a recoloured picture",
+  "author": { "name": "simonepontz", "url": "https://github.com/simonepontz" },
+  "homepage": "https://github.com/simonepontz/minisketch",
+  "repository": "https://github.com/simonepontz/minisketch",
+  "license": "MIT",
+  "keywords": ["miniatures", "painting", "wargaming", "colour"]
+}
